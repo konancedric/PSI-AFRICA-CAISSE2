@@ -5,3 +5,4 @@
 <script src="{{ asset('plugins/screenfull/dist/screenfull.js') }}"></script>
 <script src="{{ asset('all.js') }}"></script>
 <script src="{{ asset('plugins/select2/dist/js/select2.min.js') }}"></script>
+ <script src="{{ asset('plugins/tinymce/js/tinymce/tinymce.min.js') }}"></script>

@@ -421,7 +421,7 @@
 }
 
 .html-editor.h-205 .note-editor {
-  height: 205px !important;
+  min-height: 750px !important;
 }
 
 label {
@@ -429,7 +429,7 @@ label {
 }
 
 .note-editable {
-  height: 115px !important;
+  height: 400px !important;
 }
 
 .wrapper .pos-header {

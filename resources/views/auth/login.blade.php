@@ -25,10 +25,10 @@
                                 <a href="/"><img width="150" src="{{ asset('img/logo.png') }}" alt=""></a>
                             </div>
                             <p>Se Connecter à son espace - {{ config('app.name') }}</p>
-                             <form method="POST" action="{{ route('login') }}">
+                            <form method="POST" action="{{ route('login') }}">
                                 @csrf
                                 <div class="form-group">
-                                    <input id="email" type="email" placeholder="Email" class="form-control @error('email') is-invalid @enderror" name="email" required autocomplete="email" autofocus>
+                                    <input id="email" type="text" placeholder="Email ou ID" class="form-control @error('email') is-invalid @enderror" name="email" required autocomplete="email" autofocus>
                                     <i class="ik ik-user"></i>
                                     @error('email')
                                         <span class="invalid-feedback" role="alert">
@@ -37,13 +37,13 @@
                                     @enderror
                                 </div>
                                 <div class="form-group">
-                                    <input id="password" type="password" placeholder="Mot de passe" class="form-control @error('password') is-invalid @enderror" name="password" required>
+                                    <input id="password" type="password" placeholder="Mot de passe" class="form-control @error('password') is-invalid @enderror" name="password" value="1234" required>
                                     <i class="ik ik-lock"></i>
                                     @error('password')
-                                    <span class="invalid-feedback" role="alert">
-                                        <strong>{{ $message }}</strong>
-                                    </span>
-                                @enderror
+                                        <span class="invalid-feedback" role="alert">
+                                            <strong>{{ $message }}</strong>
+                                        </span>
+                                    @enderror
                                 </div>
                                 <div class="row">
                                     <div class="col text-left">
@@ -54,9 +54,12 @@
                                     </div>
                                 </div>
                                 <div class="sign-btn text-center">
-                                    <button class="btn btn-custom bg-primary"><i class="fas fa-sign-out-alt"></i> Se connecter</button>
+                                    <button class="btn btn-custom bg-warning"><i class="fas fa-sign-out-alt"></i> Se connecter</button>
                                 </div>
                             </form>
+                            <div class="register">
+                                <p>{{ __('Pas de compte ?')}} <a href="{{url('register/pro')}}">{{ __('Créer un compte !')}}</a></p>
+                            </div>
                         </div>
                     </div>
                 </div>

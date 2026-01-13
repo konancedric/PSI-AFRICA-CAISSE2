@@ -13,5 +13,7 @@ class VerifyCsrfToken extends Middleware
      */
     protected $except = [
         //
+        //'/villes/add-historique'
+        'signature/*',  // Routes publiques de signature de contrat
     ];
 }

@@ -108,6 +108,8 @@ class RegisterController extends Controller
                     'contact' => 'required',
                     'username' => 'required',
                     'logo_ent' => 'required',
+                    'id_ville' => 'required',
+                    'id_souscategorie' => 'required',
                 ]);
                 if ($validator->fails())
                 {
@@ -146,6 +148,8 @@ class RegisterController extends Controller
                     $Entreprises->emailent =  $request->emailent;
                     $Entreprises->username =  $request->username;
                     $Entreprises->adresse =  $request->adresse;
+                    $Entreprises->id_ville =  $request->id_ville;
+                    $Entreprises->id_souscategorie =  $request->id_souscategorie;
                     $Entreprises->user1d =  $user1d;
                     $Entreprises->logo_ent =  $logoEnt;
                     $Entreprises->save();

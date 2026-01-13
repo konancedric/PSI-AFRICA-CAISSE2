@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(php artisan:*)",
+      "Bash(del \"database\\migrations\\2025_11_07_235936_fix_statut_encoding_in_crm_contracts_table.php\")"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
